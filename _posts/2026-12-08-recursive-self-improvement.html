@@ -1,0 +1,218 @@
+---
+layout: post
+title: "Recursive Self-Improvement, Explained Four Ways"
+date: 2026-12-08 09:00:00 -0600
+summary: "AI that does the research to build the next AI. Where that loop stands in December 2026, its security risks, who controls it, and the open ethics questions, as plain text, a diagram, an interactive chart and an 86-second video."
+description: "Recursive self-improvement in AI as plain text, a diagram, an interactive chart and a video, with sources and the main positions on risk, control and oversight."
+---
+
+<p>Recursive self-improvement (RSI) means AI doing the research that builds the next, better AI. In late 2026 it moved from a thought experiment to a line in a company's securities filing. Read it here four ways: plain text, a diagram, an interactive chart and a short video. Each one carries the same picture, so start with whichever suits you.</p>
+
+<p>The payoff is two questions you can put to any RSI headline: which stage of the loop does it cover, and who checked?</p>
+
+<div class="xp-figure" id="xp-map">
+  <div class="xp-scroll">
+    <svg class="xp-map" viewBox="0 0 580 400" role="group" aria-label="Diagram of the recursive self-improvement loop with the human review gate, compute, and two failure points">
+      <defs><marker id="xp-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="xp-arrow"/></marker></defs>
+      <rect class="xp-box" x="10" y="10" width="150" height="42" rx="4"/>
+      <text x="85" y="36" text-anchor="middle" class="xp-strong">Humans set goals</text>
+      <path class="xp-edge" d="M160 31 H198" marker-end="url(#xp-ah)"/>
+      <g class="xp-node" tabindex="0" role="button" data-target="plain-text" data-info="The current model. In an RSI loop it is both the product and the worker that builds the next product.">
+        <rect class="xp-box" x="200" y="10" width="130" height="42" rx="4"/>
+        <text x="265" y="36" text-anchor="middle" class="xp-mid">Model, gen N</text>
+      </g>
+      <path class="xp-edge" d="M330 31 H368" marker-end="url(#xp-ah)"/>
+      <g class="xp-node" tabindex="0" role="button" data-target="plain-text" data-info="AI research work: writing code, running experiments, reading results. RAND reports that most new code at several frontier labs is now AI-written.">
+        <rect class="xp-box" x="370" y="10" width="200" height="42" rx="4"/>
+        <text x="470" y="36" text-anchor="middle" class="xp-mid">Code and experiments</text>
+      </g>
+      <g class="xp-node" tabindex="0" role="button" data-target="positions" data-info="Compute. Experiments need chips and power, so few companies can run the loop at the frontier. Skeptics say this limit also slows the loop down.">
+        <rect class="xp-box" x="450" y="104" width="120" height="42" rx="4"/>
+        <text x="510" y="130" text-anchor="middle" class="xp-mid">Compute</text>
+      </g>
+      <path class="xp-edge" d="M510 104 V55" marker-end="url(#xp-ah)"/>
+      <path class="xp-edge" d="M410 52 V200 H342" marker-end="url(#xp-ah)"/>
+      <text class="xp-small" x="404" y="190" text-anchor="end">produces</text>
+      <g class="xp-node" tabindex="0" role="button" data-target="xp-chart-section" data-info="The review gate. People test the candidate before it is used to build the next one. Proposals include a 60 to 90 day wait and government testing with power to block.">
+        <rect class="xp-q" x="200" y="178" width="140" height="44" rx="22"/>
+        <text x="270" y="205" text-anchor="middle" class="xp-strong">Review gate</text>
+      </g>
+      <path class="xp-edge" d="M200 200 H162" marker-end="url(#xp-ah)"/>
+      <g class="xp-node" tabindex="0" role="button" data-target="loop-status" data-info="The next model. If it is better at AI research, the next lap is shorter. When no human step remains before the next lap, the loop is closed.">
+        <rect class="xp-good" x="10" y="178" width="150" height="44" rx="4"/>
+        <text x="85" y="205" text-anchor="middle" class="xp-strong">Better model</text>
+      </g>
+      <path class="xp-edge" d="M85 178 V120 H265 V55" marker-end="url(#xp-ah)" stroke-dasharray="5 4"/>
+      <text class="xp-small" x="175" y="112" text-anchor="middle">becomes the worker</text>
+      <g class="xp-node" tabindex="0" role="button" data-target="video" data-info="Security risk. A research agent has insider access to code, data and models. RAND warns that a compromised agent could subtly shape future models.">
+        <rect class="xp-end" x="370" y="290" width="200" height="44" rx="4"/>
+        <text x="470" y="317" text-anchor="middle" class="xp-mid">Hijacked research agent</text>
+      </g>
+      <path class="xp-edge" d="M440 290 V55" marker-end="url(#xp-ah)"/>
+      <g class="xp-node" tabindex="0" role="button" data-target="video" data-info="Alignment risk. If the goal is slightly wrong, each generation optimizes harder for the wrong thing (reward hacking), and checks may not keep up.">
+        <rect class="xp-end" x="170" y="290" width="200" height="44" rx="4"/>
+        <text x="270" y="317" text-anchor="middle" class="xp-mid">Wrong goal, amplified</text>
+      </g>
+      <path class="xp-edge" d="M270 290 V225" marker-end="url(#xp-ah)"/>
+      <text class="xp-small" x="10" y="380">Dashed arrow: the step that closes the loop. Shaded boxes: failure points.</text>
+    </svg>
+  </div>
+  <p class="xp-info" id="xp-nodeinfo" aria-live="polite"></p>
+  <p class="xp-cap">Figure 1. The loop today. Humans set the goals and run the review gate. RSI in the strong sense means the dashed arrow runs with no human step on it.</p>
+</div>
+
+<h2 id="plain-text">RSI in plain text</h2>
+
+<p>The loop, its status, its risks and who controls it, in short sentences, then a test you can run on any RSI claim.</p>
+
+<p>Recursive self-improvement (RSI) is a loop. An AI system does research that makes a better AI system. The better system then does that research faster. If each turn of the loop is shorter than the last, progress can speed up quickly.</p>
+
+<p>Today the loop is not closed. RAND reports that most new code at several frontier labs comes from AI. RAND also reports that no disclosed system sets its own research agenda or designs its own successor. Humans still choose the goals and check the results.</p>
+
+<p>The risks come from speed and access. A research agent can read a lab's most sensitive code, data and models. If an attacker controls that agent, the attacker can change future models in small ways. A loop can also make a wrong goal stronger each time, because each version optimizes harder for it.</p>
+
+<p>A few companies control the loop. The loop needs very large amounts of compute, and few companies own that much. A civil society group, AI Safety Connect, says that these companies set, measure and judge their own limits.</p>
+
+<h3>Check a claim about RSI</h3>
+
+<ol>
+  <li>Find the primary source of the claim.</li>
+  <li>Identify who makes the claim and what they can gain from it.</li>
+  <li>Find which part of the loop the claim covers: code, experiments, goals or successor design.</li>
+  <li>Find who checks the result: the company, a government or an independent auditor.</li>
+  <li>Compare the claim with one skeptical source before you repeat it.</li>
+</ol>
+
+<div class="xp-panel" id="xp-dial" hidden>
+  <p class="xp-label">Where the loop stands, from loose to strict plain English</p>
+  <div class="xp-seg" role="group" aria-label="Reading level">
+    <button type="button" data-lvl="0">Loose</button><button type="button" data-lvl="1">Medium</button><button type="button" data-lvl="2" aria-pressed="true">Plain</button><button type="button" data-lvl="3">Strict</button>
+  </div>
+  <p class="xp-sample" id="xp-sample"></p>
+  <p class="xp-stats" id="xp-stats"></p>
+</div>
+<script type="application/json" id="xp-dial-data">{
+ "samples": [
+  "So right now, the honest answer is that the loop isn't really closed yet, because even though a lot of the code at the big labs is apparently being written by AI these days, there's still no system anyone has disclosed that goes off and picks its own research direction or designs the model that replaces it, and people are still the ones deciding what to work on and checking whether it worked.",
+  "The loop is not closed yet. Much of the new code at the big labs is written by AI, but no disclosed system picks its own research agenda or designs its own successor, so people still decide the goals and check the results.",
+  "Today the loop is not closed. RAND reports that most new code at several frontier labs comes from AI. RAND also reports that no disclosed system sets its own research agenda or designs its own successor. Humans still choose the goals and check the results.",
+  "The loop is not closed. AI writes most new code at frontier laboratories. No disclosed system sets the research agenda. No disclosed system designs the next system. Persons select the goals. Persons examine the results."
+ ],
+ "verdicts": [
+  "Hard to follow",
+  "Better, still long",
+  "Clear and natural",
+  "Clear but robotic"
+ ],
+ "best": 2
+}</script>
+
+<h2 id="loop-status">Is the loop closed?</h2>
+
+<p>AI research has four stages. The loop closes only when the last one feeds the first with no person in between.</p>
+
+<p>Humans pick the research goals. AI writes most of the new code at several frontier labs. AI also runs experiments, but labs do not report how much. Humans still design the successor model. Because the last stage does not feed back into the first without a person, the loop is not closed.</p>
+
+<div class="xp-figure">
+  <div class="xp-scroll"><svg class="xp-loop" viewBox="0 0 520 210" role="img" aria-label="Four stages: pick goals by humans, write code mostly by AI, experiments with AI share not reported, design successor by humans, with a gap where the loop would close">
+    <rect class="xp-box" x="6" y="40" width="112" height="60" rx="4"/>
+    <text x="62" y="66" text-anchor="middle" class="xp-mid">Pick goals</text>
+    <text x="62" y="86" text-anchor="middle" class="xp-small">humans</text>
+    <rect class="xp-good" x="138" y="40" width="112" height="60" rx="4"/>
+    <text x="194" y="66" text-anchor="middle" class="xp-mid">Write code</text>
+    <text x="194" y="86" text-anchor="middle" class="xp-small">mostly AI</text>
+    <rect class="xp-box" x="270" y="40" width="112" height="60" rx="4"/>
+    <text x="326" y="66" text-anchor="middle" class="xp-mid">Experiments</text>
+    <text x="326" y="86" text-anchor="middle" class="xp-small">not reported</text>
+    <rect class="xp-box" x="402" y="40" width="112" height="60" rx="4"/>
+    <text x="458" y="66" text-anchor="middle" class="xp-mid">Successor</text>
+    <text x="458" y="86" text-anchor="middle" class="xp-small">humans</text>
+    <path class="xp-edge" d="M118 70 H136" marker-end="url(#xp-ah)"/>
+    <path class="xp-edge" d="M250 70 H268" marker-end="url(#xp-ah)"/>
+    <path class="xp-edge" d="M382 70 H400" marker-end="url(#xp-ah)"/>
+    <path class="xp-edge" d="M458 100 V160 H300"/>
+    <path class="xp-edge" d="M220 160 H62 V102" marker-end="url(#xp-ah)"/>
+    <text x="260" y="165" text-anchor="middle" class="xp-strong">gap</text>
+    <text x="260" y="196" text-anchor="middle" class="xp-small">No disclosed system closes this arrow (RAND)</text>
+  </svg></div>
+  <p class="xp-cap">Figure 2. The same status as a diagram.</p>
+</div>
+
+<h2 id="xp-chart-section">How a review gate changes the loop's speed</h2>
+
+<p>The policy fight is about speed. Each generation of models speeds up the research for the next one by a factor you pick. A review gate adds a fixed wait to every generation, like the 60 to 90 day pause Dario Amodei has proposed.</p>
+
+<div class="xp-panel" id="xp-calc">
+  <p class="xp-label">Toy model with assumed inputs, not a forecast</p>
+  <div class="xp-controls" id="xp-controls" hidden>
+    <label for="xp-spd">Speedup per generation <output id="xp-spd-o">1.6×</output><input type="range" id="xp-spd" min="1" max="3" step="0.1" value="1.6"></label>
+    <label for="xp-gate">Review gate <output id="xp-gate-o">60 days</output><input type="range" id="xp-gate" min="0" max="120" step="5" value="60"></label>
+  </div>
+  <p class="xp-formula">days for generation k = 180 ÷ s<sup>k−1</sup> + g · s is the speedup, g is the review gate, 8 generations</p>
+  <dl class="xp-totals">
+    <div><dt>Total time</dt><dd id="xp-t-tot">949 days</dd></div>
+    <div><dt>Last generation</dt><dd id="xp-t-last">67 days</dd></div>
+    <div><dt>Share in review</dt><dd id="xp-t-rev">51%</dd></div>
+  </dl>
+  <div class="xp-scroll" id="xp-chart-wrap" hidden><svg id="xp-chart" viewBox="0 0 540 270" role="img" aria-label="Line chart of days per generation, with the review gate marked as a dashed floor"></svg></div>
+  <p class="xp-tip" id="xp-tip" hidden>The dashed line is the review gate, the floor no generation can go under. Point at a dot to see that generation.</p>
+  <details class="xp-table">
+    <summary>Table view</summary>
+    <table>
+      <thead><tr><th>Generation</th><th>Research days</th><th>Total days</th></tr></thead>
+      <tbody id="xp-rows">
+        <tr><td>1</td><td>180</td><td>240</td></tr>
+        <tr><td>2</td><td>112</td><td>172</td></tr>
+        <tr><td>3</td><td>70</td><td>130</td></tr>
+        <tr><td>4</td><td>44</td><td>104</td></tr>
+        <tr><td>5</td><td>27</td><td>87</td></tr>
+        <tr><td>6</td><td>17</td><td>77</td></tr>
+        <tr><td>7</td><td>11</td><td>71</td></tr>
+        <tr><td>8</td><td>7</td><td>67</td></tr>
+      </tbody>
+    </table>
+  </details>
+</div>
+
+<p>The 180-day first generation and the speedup are assumptions for illustration. Worked by hand at the defaults: research totals 180 × (1 − 1.6<sup>−8</sup>) ÷ (1 − 1/1.6) = 468.8 days, the gate adds 8 × 60 = 480, so the total is 949 days. Watch the share in review: as the loop speeds up, the gate becomes most of the time, which is why speed limits are now the main policy lever on the table.</p>
+
+<h2 id="video">The loop in 86 seconds</h2>
+
+<p>The loop, where it stands, why speed matters, the two security risks, and who holds the controls, each drawn as it moves. Captions are burned in; this cut has no narration.</p>
+
+<div class="xp-video">
+  <video controls preload="none" playsinline poster="/assets/img/writing/recursive-self-improvement/poster.webp" src="/assets/video/writing/recursive-self-improvement/explainer.mp4"></video>
+</div>
+
+<h2 id="positions">Who says what</h2>
+
+<ul>
+  <li><strong>Labs, cautious.</strong> Anthropic's amended S-1 filing says it "may imminently meet" its own threshold for AI-accelerated progress, has designated no current model as past it, and will not build successors without "meaningful human supervision" (<a href="https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/">TechCrunch</a>). OpenAI says fully autonomous RSI is not happening today (<a href="https://www.ibm.com/think/news/why-recursive-self-improvement-ai-serious-question">IBM Think</a>).</li>
+  <li><strong>Insiders, urgent.</strong> A Gladstone AI report, based on about six researchers at top labs, says most of them expect RSI to start within 3 to 12 months. That is the report's claim, not a measured fact (<a href="https://time.com/article/2026/10/14/recursive-self-improvement-AI-report/">TIME</a>).</li>
+  <li><strong>Security.</strong> RAND: research agents hold insider-level access, a compromised agent could subtly shape future systems, labs report no systematic data on how much research is automated, and the window for oversight is shrinking (<a href="https://www.rand.org/pubs/perspectives/PEA5068-1.html">RAND</a>).</li>
+  <li><strong>Skeptics.</strong> Michael Littman of Brown doubts the concept is even logically coherent (IBM Think). Richard Socher, CEO of the startup Recursive, says supply chains, compute and human-set goals limit any runaway, as reported by <a href="https://cryptobriefing.com/recursive-ceo-socher-ai-self-improvement-fears/">Crypto Briefing</a> from a Fortune interview.</li>
+  <li><strong>Civil society.</strong> The 99 signatories of an AI Safety Connect statement say "the companies set, measure, and judge their own limits" and ask for an independent authority, auditor-set tests, shutdown mechanisms and international thresholds (<a href="https://www.aisafetyconnect.org/statement2026">AI Safety Connect</a>).</li>
+  <li><strong>Lawmakers.</strong> US bills now aim at speed rather than at single models: quarterly reports, a duty to keep the ability to throttle or shut down, and continuous examination. California's expert report asks for state power to cap RSI (<a href="https://iapp.org/news/a/a-view-from-dc-everyone-is-talking-about-recursive-self-improvement">IAPP</a>).</li>
+  <li><strong>Lab CEOs.</strong> Dario Amodei has proposed a 60 to 90 day wait before a new frontier model is used to improve its successor, plus testing with blocking power (IAPP). Sam Altman says he is "not certain" RSI would be safe and wants shared guardrails, as reported by <a href="https://cryptobriefing.com/sam-altman-limits-recursive-self-improvement/">Crypto Briefing</a>.</li>
+</ul>
+
+<h2 id="ethics">Three ethics questions still open</h2>
+
+<ol>
+  <li><strong>Who decides?</strong> Today each lab defines its own threshold and declares whether it has crossed it. The proposals above would move that call to government testers or licensed auditors, which raises its own questions about expertise and capture.</li>
+  <li><strong>Who can see?</strong> Rules triggered by public release miss a loop that runs inside a lab. Every serious proposal starts with reporting on internal use, because oversight cannot work on what nobody outside can observe.</li>
+  <li><strong>Who answers for it?</strong> When a model helped design its successor and that successor fails, responsibility gets harder to trace. The labs' current answer is a promise of human supervision. Critics want someone else to check that promise.</li>
+</ol>
+
+<h2 id="the-test">The test to keep</h2>
+
+<p>The loop is turning faster but is not closed, and the people best placed to say when it closes are the same companies racing to close it. The live debate has moved to a practical question: who holds the brake while it gets closer.</p>
+
+<p>Read every RSI claim with two questions: which stage of the loop, and who checked.</p>
+
+<hr>
+
+<p class="xp-credit">Sources: RAND, Sarma, Steratore, Jacob and Bhatt, <a href="https://www.rand.org/pubs/perspectives/PEA5068-1.html">"Recursive Self-Improvement and Automated AI Research and Development"</a>, 12 October 2026; TechCrunch on Anthropic's S-1/A, 2 November 2026; IBM Think, 16 September 2026; TIME on the Gladstone AI report, 14 October 2026; IAPP, 4 December 2026; AI Safety Connect civil society statement, 24 September 2026. The Socher and Altman views come from Crypto Briefing's reports (6 and 7 December 2026); the original interviews were not checked. Left out as unverified: AI research speedup multipliers and internal automation percentages that appeared only in secondary write-ups. The chart's model and the bar heights in the video are illustrations, not data from any source.</p>
+
+<script src="/assets/js/explainer.js" defer></script>
+<script src="/assets/js/recursive-self-improvement.js" defer></script>
